@@ -1,0 +1,7 @@
+Name: Vithesh Pottabathini
+GitHub Username: PVithesh
+Discord: vithesh31_11638
+College / Year: Kommuri Pratap Reddy Institute of Technology / 2026
+Roll Number (IIITA students only): N/A
+Devices you can test on (e.g. Android Chrome, iPhone Safari): Windows Chrome, Android Chrome
+Something interesting about me: I build full-stack web apps and love diving into open-source and competitive programming.
